@@ -1,0 +1,74 @@
+[
+ {
+  "cid": "mila-2026-12-04-01",
+  "figur": "mila",
+  "video": "hf_20261203_134448_2cb16aaf-cff9-407a-a5ff-76c98787bd46",
+  "off": "hf_20261203_134305_201d0a6f-2b15-49f5-a385-4ace978c66e9",
+  "hook": "Heller Fleck nach dem Ölen?",
+  "key": "Ölen?",
+  "text2": "Leimreste vorher wegschleifen"
+ },
+ {
+  "cid": "mila-2026-12-06-01",
+  "figur": "mila",
+  "video": "hf_20261203_135145_b40742ce-a454-479c-830d-9230506d9559",
+  "off": "hf_20261203_135237_02a86b4f-20b7-49de-94c9-a2e76cdeb7f1",
+  "hook": "Brett verzogen?",
+  "key": "verzogen?",
+  "text2": "Flach lagern · Leisten dazwischen"
+ },
+ {
+  "cid": "mila-2026-12-08-01",
+  "figur": "mila",
+  "video": "hf_20261203_134449_70ccd19e-f8a2-4569-809d-d020415f24f2",
+  "off": "hf_20261203_134305_ba529eb4-a110-43c7-a65d-01877e4084c6",
+  "hook": "Dunkle Enden nach dem Ölen?",
+  "key": "Enden",
+  "text2": "Hirnholz vorher feiner schleifen"
+ },
+ {
+  "cid": "mila-2026-12-10-01",
+  "figur": "mila",
+  "video": "hf_20261203_134449_c9fcaf00-f567-41cf-aa95-08662db8adb1",
+  "off": "hf_20261203_134306_09b82b35-7177-40f6-8ea2-0f4e27266f35",
+  "hook": "Zwingen zu früh ab?",
+  "key": "zu früh",
+  "text2": "Leim über Nacht trocknen lassen"
+ },
+ {
+  "cid": "nele-2026-12-04-01",
+  "figur": "nele",
+  "video": "hf_20261203_134448_86a82447-d9a4-497f-9ecf-e0c1a6ac6187",
+  "off": "hf_20261203_134305_3402aca0-4265-496d-9f92-27aa57895bd8",
+  "hook": "Einbeinstand: 30 Sek.",
+  "key": "30 Sek.",
+  "text2": "Blick auf einen Punkt · Seite wechseln"
+ },
+ {
+  "cid": "nele-2026-12-06-01",
+  "figur": "nele",
+  "video": "hf_20261203_134450_7273190c-0fb4-4b88-8071-b5f6f3e3a01d",
+  "off": "hf_20261203_134305_c3255d98-4df8-4c6b-863f-c697bcf286c4",
+  "hook": "Kniebeuge halten. Mach mit.",
+  "key": "Mach mit.",
+  "text2": "Knie Richtung Zehen · Fersen am Boden"
+ },
+ {
+  "cid": "nele-2026-12-08-01",
+  "figur": "nele",
+  "video": "hf_20261203_134530_dc694dbc-c3a4-41d9-ac7e-697634a4685c",
+  "off": "hf_20261203_134535_9f3df8cb-a76a-4c1e-8bae-350ae91fb111",
+  "hook": "Feierabend: 1 Min. atmen.",
+  "key": "1 Min.",
+  "text2": "Knie angestellt · langsam ausatmen"
+ },
+ {
+  "cid": "nele-2026-12-10-01",
+  "figur": "nele",
+  "video": "hf_20261203_134530_03ba3e9f-cf66-41fc-9e0e-371079193d1f",
+  "off": "hf_20261203_134534_f5e7e34a-a6bb-4452-bc35-032ef75e4525",
+  "hook": "Y-Halte: 20 Sek.",
+  "key": "20 Sek.",
+  "text2": "Arme zum Y · Schultern runter"
+ }
+]

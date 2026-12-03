@@ -1,0 +1,50 @@
+[
+ {
+  "cid": "mila-2026-12-05-01",
+  "figur": "mila",
+  "video": "hf_20261203_135023_caae449c-bf60-481d-80e1-6ce10c76b7e7",
+  "hook": "Erster Hocker: 3 Versuche.",
+  "key": "3 Versuche.",
+  "skript": "Mein erster Hocker? Den hab ich dreimal gebaut. Einmal zu kurz, einmal schief. Der dritte steht heute noch. Was ging bei dir schief?"
+ },
+ {
+  "cid": "mila-2026-12-07-01",
+  "figur": "mila",
+  "video": "hf_20261203_134938_5e2b40ba-ba70-484c-9eca-24f97e950a7b",
+  "hook": "Kuli auf Holz? Lieber nicht.",
+  "key": "Kuli",
+  "skript": "Du markierst mit Kugelschreiber? Nimm lieber einen Bleistift. Den kannst du wegschleifen, Kuli zieht ins Holz. Womit markierst du?"
+ },
+ {
+  "cid": "mila-2026-12-09-01",
+  "figur": "mila",
+  "video": "hf_20261203_134942_8b8dbfd0-4a76-44d9-bc7c-c3eccd0788f7",
+  "hook": "Starter-Werkzeug: 4 Teile.",
+  "key": "4 Teile.",
+  "skript": "Du denkst, du brauchst eine ganze Werkstatt? Für den Anfang reichen eine Säge, ein Zollstock, Schleifpapier und zwei Zwingen. Was hast du schon?"
+ },
+ {
+  "cid": "nele-2026-12-05-01",
+  "figur": "nele",
+  "video": "hf_20261203_134947_e43623a9-aeda-4035-bed8-6809d26771a7",
+  "hook": "Training im Pyjama.",
+  "key": "Pyjama.",
+  "skript": "Du wartest auf die perfekte Sportkleidung? Ich trainier oft im Pyjama. Hauptsache, du fängst an. Was hält dich ab?"
+ },
+ {
+  "cid": "nele-2026-12-07-01",
+  "figur": "nele",
+  "video": "hf_20261203_134953_45993a2b-959e-4733-9240-b63b60a57abe",
+  "hook": "Dritter Stock = Training.",
+  "key": "Training.",
+  "skript": "Du wohnst im dritten Stock? Dann hast du schon ein Trainingsgerät. Ich nehm immer die Treppe, auch mit Einkauf. Wie viele Stockwerke hast du?"
+ },
+ {
+  "cid": "nele-2026-12-09-01",
+  "figur": "nele",
+  "video": "hf_20261203_135056_232f6331-42af-4377-8cce-a60b6c6b24be",
+  "hook": "Kniebeugen beim Zähneputzen.",
+  "key": "Zähneputzen.",
+  "skript": "Du hast keine Zeit zum Trainieren? Ich mach beim Zähneputzen langsame Kniebeugen. Zwei Minuten, jeden Morgen. Wann trainierst du?"
+ }
+]
