@@ -1,0 +1,8 @@
+[
+ {"cid": "mila-2026-12-14-01", "figur": "mila", "video": "hf_20261211_072517_2d5c85a8-b8c7-4a9f-a045-4606065ec443", "off": "hf_20261211_071458_ff38036d-4d14-4073-8f4a-a6dfe33f8c20", "hook": "Schraubenkopf steht raus?", "key": "steht raus?", "text2": "Loch vorher ansenken"},
+ {"cid": "mila-2026-12-16-01", "figur": "mila", "video": "hf_20261211_071713_b465493a-f9e6-4c08-9c6d-053bfdab5bb5", "off": "hf_20261211_071458_3ddae220-396f-4fdf-9ac9-d5871af12e79", "hook": "Öl klebt noch?", "key": "klebt", "text2": "Nach 20 Min. Rest abwischen"},
+ {"cid": "mila-2026-12-18-01", "figur": "mila", "video": "hf_20261211_071714_c469dafe-3313-4c7d-a1cc-0a5af172a198", "off": "hf_20261211_071458_fbd22c35-1f92-452c-8042-882821171a68", "hook": "Sägst du auf dem Strich?", "key": "Strich?", "text2": "Daneben sägen · auf der Abfallseite"},
+ {"cid": "mila-2026-12-20-01", "figur": "mila", "video": "hf_20261211_071713_42ce8591-f799-4326-84ff-304650ac2a40", "off": "hf_20261211_071459_d7876158-3841-487b-9e96-e80d38cdc33b", "hook": "Körnung übersprungen?", "key": "übersprungen?", "text2": "Körnung für Körnung schleifen"},
+ {"cid": "nele-2026-12-14-01", "figur": "nele", "video": "hf_20261211_071922_b0ed5f82-8fb7-4df5-9c27-d0094529426d", "off": "hf_20261211_071805_7d19afe1-a3e0-481d-bc52-171829305925", "hook": "Brust öffnen: 20 Sek.", "key": "20 Sek.", "text2": "Hände hinten verschränken · Schultern runter"},
+ {"cid": "nele-2026-12-16-01", "figur": "nele", "video": "hf_20261211_071713_9130e8c0-7549-400e-9eeb-cea7fa873942", "off": "hf_20261211_071459_40fc3b06-c8d2-4625-8561-7ae63f821fb3", "hook": "Nacken dehnen: 20 Sek.", "key": "20 Sek.", "text2": "Kopf zur Seite · Schulter bleibt unten"}
+]
